@@ -16,6 +16,11 @@ public class Main {
             System.out.println(player +" / Saisissez un nombre entre 1 et 9 :");
             final var inputUser = scanner.nextInt();
             game.processInput(player, inputUser);
+            if (game.checkWin()){
+                System.out.println("Le joueur "+ player +" a gagné, Félicitations\uD83C\uDF89\uD83D\uDC4F\uD83E\uDD73\uD83D\uDD25");
+                System.out.println(game);
+                break;
+            }
             player = nextPlayer(player);
         }
 
